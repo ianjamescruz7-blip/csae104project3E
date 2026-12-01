@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASHS NOTICE</title>
+    <link rel="stylesheet" href="Week3.css">
+</head>
+<body>
+    <div class="main">
+        <div class= "navbar">
+            <div class="logo">
+                <h2>ARINGAY SENIOR HIGH SCHOOL</h2>
+            </div>
+            <img src="ASHSlogo.png" alt="School Logo" width="60" height="60" style="position: absolute; top: 15px; left: 15px;">
+            
+            <div class="menu">
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">SERVICE</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <div class="search">
+                <input class="srch" type="search" name="search" placeholder="Type to text">
+                <a href="#"><button class="btn">Search</button></a>
+            </div>
+
+            <div class="content">
+                <h1 style="background: linear-gradient(180deg, #1860f2 0%, #d1920b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">WELCOME TO ARINGAY <br>SENIOR HIGH SCHOOL</h1>
+                <p style="font-size: 14px; font-family: Arial; position: absolute; top: 110px; left: 50px; color: #0033ff;"><b>
+                    We are committed to providing quality education and fostering a 
+                    nurturing<br> environment for our students. Our dedicated faculty 
+                    and staff work tirelessly<br> to ensure that every student has the 
+                    opportunity to succeed academically,<br> socially, and personally. 
+                    Join us in our mission to empower <br>the next generation of leaders and innovators.</b></p>
+
+                    <button class="cn" style="position: absolute; top: 200px; left: 2px;" type="button" data-open-screen="register-screen">JOIN US</button>
+                    
+                    <div class="form auth-actions">
+                        <h2 style="width: 247px;">Welcome</h2>
+                        <p class="link">Sign in to your account or create a new one.</p>
+                        <button class="btnn" type="button" data-open-screen="login-screen">Login</button>
+                        <button class="btnn" type="button" data-open-screen="register-screen">Register</button>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Login Page -->
+    <section class="auth-screen" id="login-screen" aria-hidden="true" aria-labelledby="login-title">
+        <div class="form auth-card">
+            <h2 id="login-title">Login Here</h2>
+            <input type="email" name="login-email" placeholder="Enter Email Here" aria-label="Email" autocomplete="email">
+            <input type="password" name="login-password" placeholder="Enter Password Here" aria-label="Password" autocomplete="current-password">
+            <button class="btnn" type="button">Login</button>
+            <p class="link">Don't have an account? <button class="text-button" type="button" data-open-screen="register-screen">Register</button></p>
+            <button class="text-button back-button" type="button" data-close-screen>Back to home</button>
+        </div>
+    </section>
+
+
+    <!-- Registration Page -->
+    <section class="auth-screen" id="register-screen" aria-hidden="true" aria-labelledby="register-title">
+        <div class="form auth-card">
+            <h2 id="register-title">Create Account</h2>
+            <input type="text" name="register-name" placeholder="Enter Full Name" aria-label="Full name" autocomplete="name">
+            <input type="email" name="register-email" placeholder="Enter Email Here" aria-label="Email" autocomplete="email">
+            <input type="password" name="register-password" placeholder="Create Password" aria-label="Password" autocomplete="new-password">
+            <button class="btnn" type="button">Register</button>
+            <p class="link">Already registered? <button class="text-button" type="button" data-open-screen="login-screen">Login</button></p>
+            <button class="text-button back-button" type="button" data-close-screen>Back to home</button>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+
+    <script src="Week3.js"></script>
+
+</body>
+</html>
